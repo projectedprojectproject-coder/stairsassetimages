@@ -199,7 +199,8 @@
           ],
           "fps": 1
         }
-      }
+      },
+      "draw_scale": 0.8167
     },
     "rival": {
       "file": "rival.png",
